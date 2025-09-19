@@ -85,6 +85,9 @@ const responses = {
       ],
     },
   },
+  'GET /v0/benefits_reference_data/service-branches': {
+    items: [{ description: 'Branch 1' }, { description: 'Branch 2' }],
+  },
 };
 
 module.exports = responses;
